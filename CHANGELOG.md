@@ -6,6 +6,8 @@ All notable changes to aresmaxs.com are documented here.
 
 ## [1.1.0] — 2026-12-04
 
+- Digital CEO Toolkit buy button held back ("Coming soon") until its Stripe link delivers the download; the Guide stays on sale.
+
 ### Fixed
 - Buy buttons now use live Stripe payment links; the Stripe test link is gone.
   - Prompt Engineering Guide, $19.99: buy.stripe.com/5kQbJ0eTG58IdwN9Zzew80a (delivers the PDF after payment)
