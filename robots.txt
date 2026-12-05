@@ -16,5 +16,6 @@ Allow: /index.html
 Allow: /privacy.html
 Allow: /terms.html
 Allow: /refund.html
+Allow: /ai-lead-responder.html
 Allow: /style.css
 Allow: /script.js
