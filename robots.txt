@@ -17,8 +17,8 @@ Allow: /privacy.html
 Allow: /terms.html
 Allow: /refund.html
 Allow: /ai-lead-responder.html
+Allow: /style.css
+Allow: /script.js
 Allow: /prompt-engineering-guide.html
 Allow: /free-prompt-templates.html
 Allow: /downloads/
-Allow: /style.css
-Allow: /script.js
